@@ -1,0 +1,4 @@
+interface:
+  display_name: "Note PDF"
+  short_description: "Turn notes into TeX and PDF review files"
+  default_prompt: "Use $note-pdf to convert this handwritten note into a model-readable TeX file and a matching PDF for review."

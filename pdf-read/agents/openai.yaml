@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Read"
+  short_description: "Audit mathematical PDFs and TeX by depth"
+  default_prompt: "Use $pdf-read with depth2 to audit this mathematical PDF or TeX source."

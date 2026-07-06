@@ -1,0 +1,96 @@
+PDF Read skill usage
+====================
+
+Skill name
+----------
+pdf-read
+
+Purpose
+-------
+Use this skill to read and audit mathematical PDFs, TeX sources, arXiv papers,
+lecture notes, theorem statements, proof fragments, bibliography entries, or
+mathematical claims.
+
+The goal is not only summarization. The goal is mathematical reading with
+project relevance and correctness discipline:
+
+1. extract the paper's question, objects, results, and notation;
+2. identify hypotheses and dependencies;
+3. check types, domains, codomains, signs, twists, weights, and hidden
+   assumptions when relevant;
+4. compare with external literature when requested or useful and access is
+   available;
+5. say how the material may help the user's project;
+6. mark uncertainty instead of hiding it.
+
+Invocation
+----------
+Use the skill by giving a PDF, TeX source, arXiv link, or mathematical claim
+and one depth command:
+
+depth1, depth=1, depth+1, d1
+  Fast survey mode. Use this to decide whether a paper is relevant.
+
+depth2, depth=2, depth+2, d2
+  Standard audit mode. Use this for a full reading report.
+
+depth3, depth=3, depth+3, d3
+  Deep proof audit mode. Use this for a theorem, proposition, lemma,
+  definition, proof step, or example.
+
+Example prompts
+---------------
+1. depth1
+
+   Use pdf-read, depth1, to read this PDF quickly. Tell me the main question,
+   main results, notation, minimal assumptions, and whether it is likely useful
+   for my project.
+
+2. depth2
+
+   Use pdf-read, depth2, to audit this TeX source. Extract the theorem index,
+   notation dictionary, assumption ledger, proof dependency map, correctness
+   risks, and project relevance.
+
+3. depth3
+
+   Use pdf-read, depth3, to audit Theorem 1.9 in this PDF. Expand the proof
+   step by step, check domains and codomains of all functors, check twists and
+   convolution order, and give a simple example or toy model.
+
+Recommended follow-up style
+---------------------------
+If a report misses a check that matters, ask to add that rule to SKILL.md. For
+example:
+
+  Update pdf-read: in depth3, every Fourier--Mukai argument must explicitly
+  record the kernel, source, target, convolution order, and identity-kernel
+  convention.
+
+Reliability labels
+------------------
+Paper states
+  The source explicitly states the result.
+
+Restated
+  The result has been paraphrased without independent verification.
+
+Checked locally
+  The step or claim has been checked for internal consistency.
+
+Depends on cited result
+  The step relies on an external theorem or reference.
+
+Plausible but unchecked
+  No contradiction has been found, but the claim has not been independently
+  verified.
+
+Needs verification
+  A specific assumption, citation, construction, or proof step must be checked.
+
+Possible issue
+  There is a concrete reason to suspect an error, ambiguity, missing hypothesis,
+  type mismatch, sign problem, or citation problem.
+
+Out of scope
+  Current information, tools, or access do not allow the check.
